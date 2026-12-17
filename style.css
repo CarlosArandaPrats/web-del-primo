@@ -203,6 +203,7 @@ a { color: inherit; }
 .cierre .ph { outline-color: #E9A877; }
 
 .pie { padding: 28px 0 36px; font-size: 14px; color: var(--tinta-2); }
+@media (max-width: 899px) { .pie { padding-bottom: 56px; } }
 .pie a { display: inline-block; padding: 3px 0; }
 .pie .contenedor { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; }
 .pie-bloque { flex: 1 1 200px; }
@@ -438,4 +439,21 @@ body { position: relative; } /* .subir-zona se mide desde el body */
 }
 @media (min-width: 900px) and (max-width: 1279px) {
   main .contenedor, .pie .contenedor { padding-right: 76px; }
+}
+.lienzo { position: relative; }
+.lienzo > span { position: absolute; display: block; }
+/* Etiqueta visible del esquema (sin alterar las piezas animadas) */
+.lienzo { position: relative; padding-top: 28px; }
+.esquema-etiqueta {
+  top: 6px;
+  left: 10px;
+  z-index: 2;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--tinta-2);
+  background: var(--papel);
+  border: 1px solid var(--linea-2);
+  border-radius: 4px;
 }
